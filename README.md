@@ -1,5 +1,7 @@
 ¡Hola! Soy Juan Pablo Ríos 🚀
+
 IT Recruiter | Talent Attraction Specialist | Tech Enthusiast
+
 ¡Bienvenido a mi perfil de GitHub! Aunque no me verás haciendo commits de código a diario, mi pasión es encontrar a los arquitectos del futuro digital. Me especializo en conectar el mejor talento técnico con oportunidades que realmente impulsen sus carreras.
 
 🔍 Sobre mi experiencia
